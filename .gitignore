@@ -1,0 +1,17 @@
+# Data: download from Zenodo (see Data/README.md)
+/Data/*
+!/Data/README.md
+
+# Generated figures and Source Data
+/Output/
+
+# Local config and working files
+.env
+
+# OS / editor / Python
+.DS_Store
+.ipynb_checkpoints/
+__pycache__/
+*.pyc
+.vscode/
+.idea/
