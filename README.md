@@ -1,6 +1,6 @@
-# SMC5/6 ssDNA Analysis
+# Koetje & Bartlett et al., Analysis scripts
 
-Analysis code for the publication on SMC5/6 protein complex interactions with single-stranded DNA (ssDNA). This repository contains Jupyter notebooks that process experimental data from single-molecule optical trapping (C-trap), fluorescence polarization, mass photometry, ATPase assays, and confocal fluorescence microscopy to produce publication figures.
+Analysis code for the publication "Geometry-based recognition of single-stranded DNA drives human SMC5/6 binding in the presence of RPA". This repository contains Jupyter notebooks that process experimental data from single-molecule optical trapping (C-trap), fluorescence polarization, mass photometry, ATPase assays, and confocal fluorescence microscopy to produce publication figures.
 
 > Structural / cryo-EM panels (Figure 6C–F, Figure 7, Supplementary Figures 7 and 9–12) and gel/alignment panels are **not** produced by this repository.
 
